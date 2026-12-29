@@ -1,0 +1,2 @@
+This file belongs to feature-A branch.
+Learning Git branching and merging.
