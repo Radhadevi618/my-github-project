@@ -1,0 +1,5 @@
+Welcome to Git Merge Conflict Experiment.
+This file is used to demonstrate conflict resolution.
+The original content is maintained on main.Welcome to Git Merge Conflict Experiment.
+This file is used to demonstrate conflict resolution.
+The original content is maintained on main.
