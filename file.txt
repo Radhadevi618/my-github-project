@@ -1,3 +1,5 @@
 Welcome to Git Merge Conflict Experiment.
-This file was modified by User 2 in branch-Y.
+This file contains changes from both users.
+User 1: Modified the file in branch-X.
+User 2: Modified the file in branch-Y.
 The original content is maintained on main.
