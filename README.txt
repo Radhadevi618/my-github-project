@@ -5,3 +5,4 @@ Practicing Git commands and version tracking.
 Learning Git branch merging.
 This change is made on the master branch.
 This change is saved temporarily using Git stash.
+User 1: Updating the project documentation.
